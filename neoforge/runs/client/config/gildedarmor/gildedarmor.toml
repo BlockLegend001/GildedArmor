@@ -1,0 +1,11 @@
+{
+  "toughnessValueGildedArmor": 4.0,
+  "enchantmentValueGildedArmor": 15,
+  "knockbackResistanceValueGildedArmor": 0.1,
+  "protectionValueGildedBoots": 6,
+  "protectionValueGildedLeggings": 7,
+  "protectionValueGildedChestplate": 10,
+  "protectionValueGildedHelmet": 6,
+  "protectionValueGildedBody": 27,
+  "durabilityValueGildedArmor": 45
+}

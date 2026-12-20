@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_smithing_table": 2,
+      "minecraft:time_since_rest": 928,
+      "minecraft:walk_one_cm": 626,
+      "minecraft:total_world_time": 984,
+      "minecraft:play_time": 928,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 928
+    },
+    "minecraft:crafted": {
+      "minecraft:air": 0
+    },
+    "minecraft:used": {
+      "gildedarmor:gilded_netherite_chestplate": 1,
+      "gildedarmor:gilded_netherite_helmet": 1,
+      "gildedarmor:gilded_netherite_leggings": 2,
+      "gildedarmor:gilded_netherite_boots": 1,
+      "minecraft:smithing_table": 1
+    }
+  },
+  "DataVersion": 5136
+}

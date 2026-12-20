@@ -1,0 +1,48 @@
+[19dic2026 12:37:48.160] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 576ms
+[19dic2026 12:37:48.188] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 13.0.0 (CLIENT in DEV)
+[19dic2026 12:37:48.189] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: D:\Programmazione\Mod\Gilded Armor\MULTILOADER\26.4\neoforge\runs\data
+[19dic2026 12:37:48.327] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 107) in 59ms
+[19dic2026 12:37:48.328] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[19dic2026 12:37:48.330] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/13.0.0/ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4/earlydisplay-13.0.0.jar
+[19dic2026 12:37:48.332] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/13.0.0/172f9e53ad657b575a09c6b67fb97f86ee01347b/loader-13.0.0.jar
+[19dic2026 12:37:48.343] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[19dic2026 12:37:48.447] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[19dic2026 12:37:48.677] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates gildedarmor%%D:\Programmazione\Mod\Gilded Armor\MULTILOADER\26.4\neoforge\build\classes\java\main;gildedarmor%%D:\Programmazione\Mod\Gilded Armor\MULTILOADER\26.4\neoforge\build\resources\main from env
+[19dic2026 12:37:49.045] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[19dic2026 12:37:49.051] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		GildedArmor 26.4-0.1 (gildedarmor)
+		Minecraft 26.4 (minecraft)
+		NeoForge 26.4.0.21-beta (neoforge)
+[19dic2026 12:37:50.080] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[19dic2026 12:37:50.253] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[19dic2026 12:37:50.255] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > net.neoforged.neoforge-coremods-26.4.0.21-beta.jar
+[19dic2026 12:37:50.728] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - gildedarmor (composite(folder(D:/Programmazione/Mod/Gilded Armor/MULTILOADER/26.4/neoforge/build/classes/java/main), folder(D:/Programmazione/Mod/Gilded Armor/MULTILOADER/26.4/neoforge/build/resources/main)))
+ - minecraft (composite(filtered(jar(D:/Programmazione/Mod/Gilded Armor/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar)), filtered(jar(D:/Programmazione/Mod/Gilded Armor/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar))))
+ - mixinextras.neoforge (jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+[19dic2026 12:37:50.757] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 47ms
+[19dic2026 12:37:50.859] [main/WARN] [mixin/]: Reference map 'gildedarmor.refmap.json' for gildedarmor.mixins.json could not be read. If this is a development environment you can ignore this message
+[19dic2026 12:37:50.860] [main/WARN] [mixin/]: Reference map 'gildedarmor.refmap.json' for gildedarmor.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[19dic2026 12:37:51.865] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[19dic2026 12:38:06.138] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [gildedarmor]
+[19dic2026 12:38:06.794] [modloading-worker-0/INFO] [GildedArmor/]: GildedArmor Loaded!
+[19dic2026 12:38:06.832] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.4.0.21-beta, for MC 26.4
+[19dic2026 12:38:08.418] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: gildedarmor-global/Registries for Reloadable (gildedarmor[1]): [gildedarmor]
+[19dic2026 12:38:10.496] [main/INFO] [net.minecraft.data.DataGenerator/]: gildedarmor-global/Registries for Reloadable (gildedarmor[1]): [gildedarmor] finished after 2068 ms
+[19dic2026 12:38:10.497] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: gildedarmor-global/Tags for minecraft:block
+[19dic2026 12:38:10.498] [main/INFO] [net.minecraft.data.DataGenerator/]: gildedarmor-global/Tags for minecraft:block finished after 1 ms
+[19dic2026 12:38:10.499] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: gildedarmor-global/Tags for minecraft:item
+[19dic2026 12:38:10.509] [main/INFO] [net.minecraft.data.DataGenerator/]: gildedarmor-global/Tags for minecraft:item finished after 9 ms
+[19dic2026 12:38:10.509] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: gildedarmor-global/Equipment Asset Definitions
+[19dic2026 12:38:10.520] [main/INFO] [net.minecraft.data.DataGenerator/]: gildedarmor-global/Equipment Asset Definitions finished after 10 ms
+[19dic2026 12:38:10.521] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: gildedarmor-global/Model Definitions
+[19dic2026 12:38:10.685] [main/INFO] [net.minecraft.data.DataGenerator/]: gildedarmor-global/Model Definitions finished after 163 ms
+[19dic2026 12:38:10.685] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 2267 ms
+[19dic2026 12:38:10.704] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 70, old count: 62, new count: 70, removed stale: 0, written: 8
+[19dic2026 12:38:10.704] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader a28d8fb
+[19dic2026 12:38:10.705] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader
